@@ -1,5 +1,13 @@
-# 💫 About Me:
-Hi there! 👋I'm Swapnil Deka, a B.Tech student in Electronics and Instrumentation at NIT Silchar. I am an aspiring IT engineer passionate about building real-world tech solutions through full-stack web development.  About Me :🔭 I'm currently working on: A hospital software dashboard (for patients, doctors, and technicians) that commands a patented microprocessor-driven machine, and a Merch Selling Website for GDGC.  👯 I'm looking to collaborate on: Open-source MERN stack applications and campus robotics projects.  🤝 I'm looking for help with: Advanced backend architecture for safely connecting web interfaces to hardware control systems.🌱 I'm currently learning: Advanced techniques in React, Node.js, Express.js, and MongoDB.  💬 Ask me about: C/C++ , building JWT-based authentication systems , or implementing e-commerce features.  ⚡ Fun fact: When I'm not coding or helping organize technical festivals on campus, you can usually find me keeping up with my gym and fitness!
+About Me:
+Hi there! I'm Swapnil Deka, an Electronics & Instrumentation Engineering student at NIT Silchar and an aspiring IT engineer passionate about building real-world software solutions.
+
+ Currently Building: An AI-driven Hemodialysis software ecosystem integrating IoT hardware with secure MERN-stack role-based dashboards, alongside an e-commerce platform for GDGC NITS.
+
+Looking to Collaborate: On open-source MERN projects and full-stack applications that safely bridge web interfaces with hardware systems.
+
+ Tech Stack: C/C++, React, Node.js, Express.js, MongoDB, JWT Authentication, and Tailwind CSS.
+
+ Beyond Coding: When I'm not developing, I'm organizing technical campus festivals or hitting my fitness goals at the gym!
 
 
 ## 🌐 Socials:
