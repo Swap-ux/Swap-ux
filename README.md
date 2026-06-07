@@ -1,13 +1,13 @@
-About Me:
-Hi there! I'm Swapnil Deka, an Electronics & Instrumentation Engineering student at NIT Silchar and an aspiring IT engineer passionate about building real-world software solutions.
+💫 About Me:
+Hi there! 👋 I'm Swapnil Deka, an Electronics & Instrumentation Engineering student at NIT Silchar and an aspiring IT engineer passionate about building real-world software solutions.
 
- Currently Building: An AI-driven Hemodialysis software ecosystem integrating IoT hardware with secure MERN-stack role-based dashboards, alongside an e-commerce platform for GDGC NITS.
+🔭 Currently Building: An AI-driven Hemodialysis software ecosystem integrating IoT hardware with secure MERN-stack role-based dashboards, alongside an e-commerce platform for GDGC NITS.
 
-Looking to Collaborate: On open-source MERN projects and full-stack applications that safely bridge web interfaces with hardware systems.
+🤝 Looking to Collaborate: On open-source MERN projects and full-stack applications that safely bridge web interfaces with hardware systems.
 
- Tech Stack: C/C++, React, Node.js, Express.js, MongoDB, JWT Authentication, and Tailwind CSS.
+🌱 Tech Stack: C/C++, React, Node.js, Express.js, MongoDB, JWT Authentication, and Tailwind CSS.
 
- Beyond Coding: When I'm not developing, I'm organizing technical campus festivals or hitting my fitness goals at the gym!
+⚡ Beyond Coding: When I'm not developing, I'm organizing technical campus festivals or hitting my fitness goals at the gym!
 
 
 ## 🌐 Socials:
